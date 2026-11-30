@@ -117,7 +117,8 @@ plt.axis('off')
 ```
 ### original image
 
-<img width="462" height="215" alt="image" src="https://github.com/user-attachments/assets/a78d6b32-dca5-4589-8096-8b96aefd138a" />
+<img width="265" height="370" alt="image" src="https://github.com/user-attachments/assets/81918136-1001-4e3d-af6c-8459331a27e4" />
+
 
 ```
 # Step 2: Convert the image to grayscale
@@ -134,7 +135,8 @@ plt.axis('off')
 
 ### Canny Edge Detection
 
-<img width="468" height="207" alt="image" src="https://github.com/user-attachments/assets/a9907db7-bf88-46be-84a3-e3e91e8e13f6" />
+<img width="271" height="372" alt="image" src="https://github.com/user-attachments/assets/a8614127-ac41-494f-b522-7e937bdd517f" />
+
 
 ```
 # Step 6: Find contours in the edged image
@@ -152,7 +154,8 @@ plt.axis('off')
 ```
 ### Handwritten Detection
 
-<img width="462" height="206" alt="image" src="https://github.com/user-attachments/assets/f23627a2-d0d8-436c-b8b6-5d5955b61632" />
+<img width="272" height="358" alt="image" src="https://github.com/user-attachments/assets/6b421c4b-3048-450f-ab65-9480f4c4130a" />
+
 
 
 # III) Object Detection with Labels in an Image using MobileNet-SSD
@@ -205,7 +208,7 @@ plt.show()
 
 ### Object Detection with MobileNet-SSD
 
-<img width="406" height="323" alt="image" src="https://github.com/user-attachments/assets/495190d0-0876-41cc-8826-e2dcea1367aa" />
+<img width="335" height="322" alt="image" src="https://github.com/user-attachments/assets/b3f0c208-306c-485c-8ea3-5db23ebd27fa" />
 
 
 
