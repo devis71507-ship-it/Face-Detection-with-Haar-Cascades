@@ -208,7 +208,7 @@ plt.show()
 
 ### Object Detection with MobileNet-SSD
 
-<img width="335" height="322" alt="image" src="https://github.com/user-attachments/assets/b3f0c208-306c-485c-8ea3-5db23ebd27fa" />
+<img width="368" height="337" alt="image" src="https://github.com/user-attachments/assets/3f6442f9-ef98-4f31-9a33-7be54bb0eb07" />
 
 
 
